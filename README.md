@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Multi-Domain-Defense-Operations/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Multi-Domain-Defense-Operations?style=for-the-badge&logo=github&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Multi-Domain-Defense-Operations/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Multi-Domain-Defense-Operations?style=for-the-badge&logo=github&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Multi-Domain-Defense-Operations/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Multi-Domain-Defense-Operations?style=for-the-badge&logo=github&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Multi-Domain-Defense-Operations/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Multi-Domain-Defense-Operations?style=for-the-badge&color=green" alt="License" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=for-the-badge&logo=github" /></a>
@@ -46,7 +46,7 @@ The **Multi-Domain Defense Operations / JADC2 / C4ISR** market is estimated at *
 
 ## 🌟 Open-Source GitHub Projects
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[ATAK-CIV (Android Team Awareness Kit)](https://github.com/deptofdefense/AndroidTacticalAssaultKit-CIV)** | <a href="https://github.com/deptofdefense/AndroidTacticalAssaultKit-CIV/stargazers"><img src="https://img.shields.io/github/stars/deptofdefense/AndroidTacticalAssaultKit-CIV?style=social&color=white" alt="Stars"/></a> | Official open-source civilian geospatial-temporal situational awareness & tactical mapping client using Cursor-on-Target (CoT) |
 | **[TAK Server](https://github.com/TAK-Product-Center/Server)** | <a href="https://github.com/TAK-Product-Center/Server/stargazers"><img src="https://img.shields.io/github/stars/TAK-Product-Center/Server?style=social&color=white" alt="Stars"/></a> | Official open-source tactical information management server routing encrypted CoT telemetry, mission packages, live video |
@@ -69,7 +69,7 @@ The **Multi-Domain Defense Operations / JADC2 / C4ISR** market is estimated at *
 
 ### 🔧 Additional Strong Open-Source Options
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[GoATAK](https://github.com/FreeTAKTeam/openTAKpickList)** | <a href="https://github.com/FreeTAKTeam/openTAKpickList/stargazers"><img src="https://img.shields.io/github/stars/FreeTAKTeam/openTAKpickList?style=social&color=white" alt="Stars"/></a> | High-concurrency Golang CoT routing & TAK server experimentation |
 | **[WarAgent](https://github.com/agiresearch/WarAgent)** | <a href="https://github.com/agiresearch/WarAgent/stargazers"><img src="https://img.shields.io/github/stars/agiresearch/WarAgent?style=social&color=white" alt="Stars"/></a> | LLM-based multi-agent strategic simulation & conflict decision modeling |

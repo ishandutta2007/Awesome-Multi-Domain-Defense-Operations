@@ -100,7 +100,7 @@
     
     <!-- Tagline -->
     <text x="600" y="225" text-anchor="middle" font-size="14" font-weight="500" fill="#58a6ff" opacity="0.9" letter-spacing="2" text-transform="uppercase">
-      Curated SaaS Platforms & Open-Source Projects for Defense Technologists
+      Curated SaaS Platforms &amp; Open-Source Projects for Defense Technologists
     </text>
   </g>
   
